@@ -1,15 +1,11 @@
 .container {
-  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;  
   padding: 20px;
-  background-color: #f4f4f9;
   border-radius: 5px;
 }
 
 h2 {
-  color: #494848;
+  color: #333;
+  font-size: 2rem;
   text-align: center;
-}
-
-div {
-  margin-bottom: 10px;
 }
