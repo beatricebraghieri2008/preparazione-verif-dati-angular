@@ -2,8 +2,8 @@ import { Component, OnInit } from '@angular/core';
 
 @Component({
   selector: 'app-container',
-  templateUrl: './container.html',  
-  styleUrls: ['./container.css']   
+  templateUrl: './container.html',
+  styleUrls: ['./container.css']
 })
 export class Container implements OnInit {
 
@@ -22,6 +22,6 @@ export class Container implements OnInit {
 
   constructor() { }
 
-  ngOnInit(): void { }
+  ngOnInit(): void {
+  }
 }
-
