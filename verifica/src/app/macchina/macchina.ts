@@ -1,11 +1,12 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 
 @Component({
   selector: 'app-macchina',
-  imports: [],
-  templateUrl: './macchina.html',
-  styleUrl: './macchina.css'
+  templateUrl: './macchina.html', 
+  styleUrls: ['./macchina.css']   
 })
 export class Macchina {
+  @Input() macchina: string = '';  
 
+  constructor() { }
 }

@@ -1,1 +1,6 @@
-<p>container works!</p>
+<div class="container">
+  <h2>Macchine da Cantiere</h2>
+  <div *ngFor="let macchina of macchineDaCantiere">
+    <app-macchina [macchina]="macchina"></app-macchina>
+  </div>
+</div>

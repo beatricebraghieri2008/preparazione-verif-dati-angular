@@ -2,27 +2,26 @@ import { Component, OnInit } from '@angular/core';
 
 @Component({
   selector: 'app-container',
-  templateUrl: './container.component.html',
-  styleUrls: ['./container.component.css']
+  templateUrl: './container.html',  
+  styleUrls: ['./container.css']   
 })
-export class ContainerComponent implements OnInit {
-  
+export class Container implements OnInit {
+
   macchineDaCantiere: string[] = [
-    'Pala Meccanica',
     'Escavatore',
+    'Pala Meccanica',
     'Betoniera',
     'Carroponte',
     'Trivella',
+    'Gru',
     'Rullo Compattatore',
     'Piattaforma aerea',
     'Muletto',
-    'Gru',
     'Carri Ponte'
   ];
 
   constructor() { }
 
-  ngOnInit(): void {
-  }
-
+  ngOnInit(): void { }
 }
+
