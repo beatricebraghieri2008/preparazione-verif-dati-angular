@@ -7,5 +7,8 @@ import { Component, Input } from '@angular/core';
 })
 export class Macchina {
   @Input() macchina: string = '';  
+  
+  pezziMacchina: string[] = ['Bulloni', 'Viti in ferro', 'Pistoni', 'Cavi', 'Olio motore'];
+
   constructor() { }
 }
